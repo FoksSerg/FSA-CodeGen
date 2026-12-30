@@ -8,7 +8,7 @@
 - **macOS:** [FSA-CodeGen-MacOS.zip](FSA-CodeGen-MacOS.zip) — распаковать и перенести `FSA-CodeGen.app` в `Applications`
 - [Последняя версия на GitHub](https://github.com/FoksSerg/FSA-CodeGen/releases/latest)
 
-<p align="left"><img src="Assets/brand/rlt-logo.png" alt="НПА Вира-Реалтайм" width="200" height="88" style="width:200px;height:88px;vertical-align:middle;">&nbsp;&nbsp;<img src="Assets/icons/app.png" alt="FSA-CodeGen" width="55" height="55" style="width:55px;height:55px;vertical-align:middle;"></p>
+<p align="left"><img src="Assets/brand/fsa-codegen-header.png" alt="FSA-CodeGen" width="263" height="88"></p>
 
 Программа создана и тестируется в ООО «НПА Вира-Реалтайм», но по замыслу это внутренний софт не только для одной компании - в перспективе FSA-CodeGen сможет использоваться для организации единого информационного пространства в любой сфере, где несколько служб, подразделений ведут один заказ — общие файлы, статусы, менеджеры и исполнители в разных ролях.
 
