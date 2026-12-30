@@ -2,7 +2,7 @@
 
 # Хронология FSA-CodeGen
 
-<p align="left"><img src="Assets/brand/rlt-logo.png" alt="НПА Вира-Реалтайм" width="200" height="88" style="width:200px;height:88px;vertical-align:middle;">&nbsp;&nbsp;<img src="Assets/icons/app.png" alt="FSA-CodeGen" width="55" height="55" style="width:55px;height:55px;vertical-align:middle;"></p>
+<p align="left"><img src="../Assets/brand/fsa-codegen-header.png" alt="FSA-CodeGen" width="263" height="88"></p>
 Что это за программа и куда она смотрит: [README.md](../README.md).
 
 <p class="version-range"><em>Версии V1.0.1 … V2.7.88, ноябрь–декабрь 2026</em></p>
@@ -451,7 +451,7 @@
 
 ---
 <div class="company">
-<p align="left"><img src="Assets/brand/rlt-logo.png" alt="НПА Вира-Реалтайм" width="200" height="88" style="width:200px;height:88px;"></p>
+<p align="left"><img src="../Assets/brand/rlt-logo.png" alt="НПА Вира-Реалтайм" width="200" height="88" style="width:200px;height:88px;"></p>
 <ul>
 <li><b>Сайт:</b> <a href="https://rlt.ru/">https://rlt.ru/</a></li>
 <li><b>Адрес:</b> Москва, ул. Красноярская, дом 1, к. 1</li>
