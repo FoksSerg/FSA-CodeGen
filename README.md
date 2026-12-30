@@ -4,7 +4,7 @@
 
 ## Скачать
 
-- **Windows:** [FSA-CodeGen-Setup.exe](FSA-CodeGen-Setup.exe)
+- **Windows:** [FSA-CodeGen-Setup.zip](FSA-CodeGen-Setup.zip) — распаковать и запустить `FSA-CodeGen-Setup.exe`
 - **macOS:** [FSA-CodeGen-MacOS.zip](FSA-CodeGen-MacOS.zip) — распаковать и перенести `FSA-CodeGen.app` в `Applications`
 - [Последняя версия на GitHub](https://github.com/FoksSerg/FSA-CodeGen/releases/latest)
 
