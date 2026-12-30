@@ -1,5 +1,7 @@
 # FSA-CodeGen
 
+Генерация кода и конфигураций АСУ ТП, совместная работа над проектами и общей документацией.
+
 ## Скачать
 
 - **Windows:** [FSA-CodeGen-Setup.exe](FSA-CodeGen-Setup.exe)
